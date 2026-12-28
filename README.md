@@ -16,7 +16,8 @@ Click a card to see the full drawing, PDF and DXF.
 <a href="03-autocad-projects/P01_Flanged_Coupling/"><img src="images/card_P01.png" width="49%" alt="P01 Flanged coupling: section view, keyway, H7/h6 fits"></a>
 <a href="03-autocad-projects/P02_Plummer_Block/"><img src="images/card_P02.png" width="49%" alt="P02 Plummer block: half section, casting, H7 bore"></a>
 <a href="03-autocad-projects/P03_Sheet_Metal_Bracket/"><img src="images/card_P03.png" width="49%" alt="P03 Sheet metal bracket: flat pattern, bend allowance"></a>
-<img src="images/card_next.png" width="49%" alt="P04 Universal joint yoke: coming next">
+<a href="03-autocad-projects/P04_Universal_Joint_Yoke/"><img src="images/card_P04.png" width="49%" alt="P04 Universal joint yoke: 3 views, hidden detail, H7 fits"></a>
+<img src="images/card_next.png" width="49%" alt="P05 Conveyor idler roller assembly: coming next">
 </p>
 
 These are self-learning practice projects. Each project page says how the drawing was made.
