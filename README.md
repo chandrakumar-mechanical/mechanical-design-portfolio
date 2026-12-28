@@ -20,7 +20,7 @@ Click a card to see the full drawing, PDF and DXF.
 <img src="images/card_next.png" width="49%" alt="P05 Conveyor idler roller assembly: coming next">
 </p>
 
-These are self-learning practice projects. Each project page says how the drawing was made.
+These are self-learning practice projects.
 
 ## What I can do
 

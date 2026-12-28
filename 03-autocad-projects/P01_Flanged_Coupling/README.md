@@ -11,7 +11,6 @@ Self-learning practice project in AutoCAD.
 - **Standards:** IS 2048 key 8 x 7 x 40, ISO 2768-mK, first angle projection
 
 Views drawn by me in AutoCAD from a practice reference.
-Dimensioning and sheet layout completed with AI help.
 
 **What I learned:** full section, keyway dimensions, H7 / h6 fits.
 

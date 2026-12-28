@@ -11,6 +11,5 @@ Self-learning practice project in AutoCAD.
 - **Standards:** keyway to IS 2048, ISO 2768-mK, first angle projection
 
 3D solid model built by me in AutoCAD from a practice reference.
-Size corrections, 2D views, dimensioning and sheet layout completed with AI help.
 
 **Files:** [PDF](P04_Universal_Joint_Yoke_Portfolio.pdf) | [DXF](P04_Universal_Joint_Yoke_Portfolio.dxf)

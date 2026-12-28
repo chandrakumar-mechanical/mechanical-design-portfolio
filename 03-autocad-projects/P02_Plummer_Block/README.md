@@ -11,7 +11,6 @@ Self-learning practice project in AutoCAD.
 - **Standards:** ISO 2768-mK, first angle projection
 
 Views drawn by me in AutoCAD from a practice reference.
-Dimensioning and sheet layout completed with AI help.
 
 **What I learned:** half section, hidden lines, spotface and H7 hole tolerance.
 
